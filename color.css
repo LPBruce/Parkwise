@@ -1,0 +1,13 @@
+/* Bright arcade-inspired palette. */
+:root{color:#27315d;background:#eef0ff}
+body,.app{background:radial-gradient(ellipse at 10% 10%,#d9fbff 0,transparent 35%),radial-gradient(ellipse at 90% 15%,#f8dfff 0,transparent 38%),linear-gradient(145deg,#edf2ff,#fff1ea 70%,#e4fff7);color:#25315e}
+header{background:#ffffffc9;border-color:#d7dfff}.logo{background:linear-gradient(145deg,#6646e8,#3479e9);box-shadow:0 5px 18px #6d55df55}.logo span{color:#b8ffdd}
+.brand b{color:#333a83}.brand small,.header-center,.fullscreen-hint{color:#7b81ac}.live-dot{background:#14c9ac;box-shadow:0 0 9px #23dcc2}
+.titlebar h1{color:#2e3473}.titlebar h1 span{color:#ff6b9f}.help,button{background:#fff;color:#5656a4;border-color:#dcdffd}.primary{background:linear-gradient(115deg,#7357e9,#458fe8);border-color:transparent;color:#fff;box-shadow:0 6px 18px #725be84d}
+.toolbar,.panel,.controls{background:#ffffffd9;border:1px solid #fff;box-shadow:0 8px 25px #675bc21a}.toolbar:before{color:#6c5bd1}.toolbar label{color:#8c8bae}.toolbar select{background:#f6f5ff;border-color:#e8e3fc;color:#45428c}.toolbar select:focus{border-color:#9175ef}
+.goal{background:linear-gradient(130deg,#6851d5,#346ec7 70%,#22a8ae);border:0;box-shadow:0 10px 24px #6953ce44}.goal .kicker,.goal p{color:#e2e5ff}.goal-line span:first-child{background:#a8ffde}
+.panel-head{color:#3f4388}.panel-head small{color:#a6a1ce}.stats span{color:#9396ba}.stats strong{color:#4c4aa4}.speed strong{color:#eb679e}.stats strong small{color:#9ba0c4}
+.assists label{color:#62649a}.assists input{accent-color:#8765e9}.controls{background:linear-gradient(130deg,#f3efff,#edfaff)}.controls p{color:#7878a7}.controls kbd{color:#6756b1;border-color:#e6e0fb}
+.notice{background:#e6fbf5;color:#167765}.notice.warn{background:#fff2d5;color:#805716}.notice.danger{background:#ffe4e8;color:#a91f47}
+.stage{background:linear-gradient(145deg,#4b4c99,#286f91 65%,#284657);box-shadow:0 10px 25px #5e5bba40}.stage-head .kicker{color:#c8e5ff}.stage-head h2{color:#fff}.view-tag{background:#ffffff2a;color:#e6f7ff}.canvas-wrap{background:#26394b}.stage-foot{color:#e6efff}.legend.target{background:#67f9d2}.legend.trail{background:#ffe28f}
+.touch button{background:#f1ebff;color:#674ab3;border-color:#ddd1ff}.touch button.active{background:#785bdd;color:white}dialog{background:#fffaff;color:#34366e}

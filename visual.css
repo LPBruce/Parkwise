@@ -1,0 +1,25 @@
+/* Light control panel around the garage canvas. */
+:root{color-scheme:light;color:#203b38;background:#eef4f1}
+.toolbar{flex-wrap:wrap}
+body{background:#eef4f1;color:#203b38}
+header{background:#fff;border-color:#d5e3dd;box-shadow:0 4px 18px #315b4812}
+header p,.hint,.stage-foot,.disclaimer{color:#586f68}
+.mark{background:#d4eee2;color:#205c4b;border-radius:8px}
+.stage,.panel{background:#fff;border:1px solid #d5e3dd;border-radius:10px;box-shadow:0 8px 24px #315b4812}
+.canvas-wrap{border:4px solid #b8cdc2;border-radius:6px;box-shadow:0 8px 20px #173b2a22}
+.goal{background:#e6f3ec;border-left:4px solid #258866}.goal p{color:#3d5c51}
+.eyebrow{color:#32765e}label{color:#3d5c51}select{background:#fff;color:#203b38;border-color:#9db8aa}
+button,select{border-radius:6px}button{background:#267c60;color:#fff;box-shadow:0 3px 8px #315b4820}button.quiet{background:#fff;color:#275c4b;border-color:#a9c3b5}
+.stats span,.stats small,.toggle small{color:#587267}.stats strong{color:#203b38}.toggle{color:#304e43}.toggle input{accent-color:#267c60}
+.notice{background:#e7f3ec;color:#244c3c;border-color:#409875}.notice.warn{background:#fff2d6;color:#684900;border-color:#cc951d}.notice.danger{background:#ffe5e0;color:#8b261d;border-color:#d94330}
+.shortcuts p{color:#49675b}kbd{background:#edf4ef;border-color:#c1d5c8;color:#244536}
+.touch button{background:#e2f0e8;color:#24533f;border-color:#a6c8b5}.touch button.active{background:#267c60;color:#fff}
+dialog{background:#fff;color:#203b38;border-color:#b2c9bb}dialog p{color:#405f53}
+/* Desktop cockpit */
+body{background:#eef3f1;color:#203531}header{padding:19px max(30px,calc((100vw - 1640px)/2));background:#f9fcfa}
+header h1{font-size:21px;letter-spacing:.04em}header p{letter-spacing:.12em}.mark{width:44px;height:44px;border-radius:14px;background:#1b6953;color:#fff}
+main{max-width:1640px;padding:22px 30px}.toolbar{padding:18px;background:#fff;border:1px solid #dce8e2;border-radius:16px;gap:14px;box-shadow:0 8px 30px #295b4510}
+select{min-width:135px;border-radius:9px;padding:11px 30px 11px 12px}.actions{align-self:end}.layout{grid-template-columns:minmax(0,1fr) 310px;gap:18px}
+.stage,.panel{border-radius:16px}.stage{padding:20px}.stage-head{margin-bottom:16px}.stage h2{font-size:22px}.eyebrow{font-size:11px;letter-spacing:.12em}.panel{padding:20px}.panel h3{font-size:14px;letter-spacing:.03em}.stats{gap:19px}.stats strong{font-size:21px}.goal h2{font-size:20px}
+.canvas-wrap{border:0;border-radius:11px;box-shadow:0 10px 24px #173b2a25}.stage-foot{padding-top:15px}.touch button{border-radius:10px}.notice{border-radius:5px}
+@media(max-width:1050px){.layout{grid-template-columns:1fr}aside{grid-template-columns:repeat(2,minmax(0,1fr))}}

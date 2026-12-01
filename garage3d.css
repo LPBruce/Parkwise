@@ -1,0 +1,2 @@
+.canvas-wrap .rendered-3d{visibility:hidden}.canvas-wrap .garage-3d{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}.canvas-wrap .overlay{z-index:2}
+.toolbar [hidden]{display:none}

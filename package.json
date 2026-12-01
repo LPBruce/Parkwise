@@ -1,0 +1,16 @@
+{
+  "name": "parkwise-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Parkwise parking practice desktop app",
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^45.5.0"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

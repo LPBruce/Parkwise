@@ -1,6 +1,6 @@
 # Parkwise · 停车练习场
 
-双击 `index.html` 即可在现代浏览器中打开，无需安装依赖或启动服务器。
+桌面版需要 Node.js。首次运行在项目目录执行 `npm install`，随后使用 `npm start` 启动 Electron。当前三维场景依赖项目中的 Three.js；本地文件直接打开时浏览器可能限制模块加载，建议使用 Electron。
 
 - W / ↑ 前进，S / ↓ 倒车；A / ← 和 D / → 控制前轮。
 - 空格刹车，Esc 暂停，R 重置。触屏可使用页面底部按钮。
